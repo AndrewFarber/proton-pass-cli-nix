@@ -1,0 +1,12 @@
+{
+  "aarch64-linux": {
+    "sha256": "f58e879d9c5d8dae2357958e8184c2b3c462b8cdae3828a44c30294947d169ca",
+    "url": "https://proton.me/download/pass-cli/2.8.0/pass-cli-linux-aarch64",
+    "version": "2.8.0"
+  },
+  "x86_64-linux": {
+    "sha256": "8219088a3cb3ec75f2e3001aff18b92939b0f5f957603109c65c09910f4cd0a6",
+    "url": "https://proton.me/download/pass-cli/2.8.0/pass-cli-linux-x86_64",
+    "version": "2.8.0"
+  }
+}
